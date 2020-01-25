@@ -10,7 +10,7 @@ The task given under ICP_1 was
 ![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_1/Documentation/Task_4.png)
 
 
-**2.Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub ** 
+**2.Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub** 
 
 I do have a Github account. I have created a repository for the ICP's and cloning them into my local machine using Github Desktop.
 
@@ -20,11 +20,11 @@ Cloning into local machine
 
 ![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_1/Documentation/Task_2_1.png)
 
-**3.Take screenshots of a repository creation and put them in the documentation folder in the local repository and sync it to the remote repository ** 
+**3.Take screenshots of a repository creation and put them in the documentation folder in the local repository and sync it to the remote repository** 
 
 ![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_1/Documentation/Task_3.png)
 
-**4.Create an HTML document named "index.html" and place it in the source folder.**
+**4.Create an HTML document named "index.html" and place it in the source folder**
 
 ![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_1/Documentation/Task_4.png)
 
