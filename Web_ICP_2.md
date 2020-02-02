@@ -80,4 +80,6 @@ Using the same CSS file which have been designed for the above task, I have writ
 
 ![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_2/Documentation/Output_3.png)
 
+[Video Link](https://drive.google.com/open?id=1U0DFfDfKha4-1RIKr66ujrtEdmT1ckX7)
+
 
