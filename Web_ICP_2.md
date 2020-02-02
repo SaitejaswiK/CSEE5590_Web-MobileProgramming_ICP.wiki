@@ -30,6 +30,22 @@ The following picture contains different HTML tags namely paragraph, strong, div
 
 **Output:**
 
+The output of Heading tags, paragraph tags and unordered list. 
+
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_2/Documentation/Output_1_1.png)
+
+The output of ordered list, span elements, strong tags.
+
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_2/Documentation/Output_1_2.png)
+
+The output of paragraph, video and Hyperlink
+
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_2/Documentation/Output_1_2.png)
+
+The output of image tags and hyperlinks.
+
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_2/Documentation/Output_1_4.png)
+
 _**CSS Task**_
 
 **Task 1: Add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.**
@@ -52,6 +68,8 @@ Now, adding the recently opened task using the new CSS file added to HTML file.
 
 **Output:**
 
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_2/Documentation/Output_2.png)
+
 **Task 2: Create a 'cube-shaped color grid' using div elements**
 
 Using the same CSS file which have been designed for the above task, I have written a separate HTML file for displaying the grid colors.
@@ -59,3 +77,7 @@ Using the same CSS file which have been designed for the above task, I have writ
 ![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_2/Documentation/Task_3_1.PNG)
 
 **Output:**
+
+![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_2/Documentation/Output_3.png)
+
+
