@@ -1,6 +1,6 @@
 # Mobile ICP 5
 
-## Name: Saitejaswi Koppuravuri
+
 ## Class ID: 15
 
 
