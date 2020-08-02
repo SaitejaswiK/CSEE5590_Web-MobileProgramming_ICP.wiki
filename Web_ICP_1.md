@@ -1,6 +1,6 @@
 # ICP 1
 
-## Name: Saitejaswi Koppuravuri
+
 ## Class ID: 15
 
 
